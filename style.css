@@ -386,3 +386,36 @@ body.dark-mode .work-status {
   background: #3b2831;
   color: #c04a70;
 }
+
+
+/* Industry Talk Details */
+.talk-details {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #ead5dc;
+}
+
+.talk-details h4 {
+    color: #8a1538;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.talk-details p,
+.talk-details li {
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.talk-details ul {
+    padding-left: 20px;
+}
+
+.evidence-img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+
