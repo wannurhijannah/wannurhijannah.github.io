@@ -315,10 +315,11 @@ body.dark-mode footer {
 
 .work-card {
   padding: 25px;
-  background: #fffdfb;
+  background-color: #fffdfb !important;
   border: 1px solid #eadde1;
   border-radius: 14px;
   transition: 0.3s;
+
 }
 
 .work-card:hover {
