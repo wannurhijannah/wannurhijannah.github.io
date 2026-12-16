@@ -412,11 +412,22 @@ body.dark-mode .work-status {
     padding-left: 20px;
 }
 
-.evidence-img {
-    width: 100%;
-    max-width: 500px;
-    height: auto;
-    border-radius: 12px;
-    margin-top: 10px;
+
+/* Evidence Image Gallery */
+
+.evidence-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
 }
+
+.evidence-gallery img {
+    width: 100%;
+    max-width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
 
